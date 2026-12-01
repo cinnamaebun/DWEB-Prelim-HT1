@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:900|Raleway:500,700");
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #fff6d0;
+  color: #611905;
+  margin: 0px;
+  background-image: url("img/background.jpg");
+  background-size: 1920px 1100px;
+   background-repeat: no-repeat; 
+  background-position: right top;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  display: flex;
+}
+.outside {
+  background-color: #940000;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  padding: 30px;
+  text-align: center;
+  margin: auto;
+  position: absolute;
+  right: 10px;
+  top: 40px;
+}
+
+.inside {
+  background-color: #fcba63;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  padding: 30px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: auto;
+  position: fixed;
+  display: flex;
+  right: 20px;
+  top: 50px;
+  font-size: 30px;
+}
+
+h1, .opening {
+  font-family: "Playfair Display", serif;
+  padding: 10px 20px 12px 20px;
+  margin: 0px;
+  color: #611905;
+}
+
+h1 {
+  font-size: 40px;
+  background-color:#fcba63;
+}
+
+.opening {
+  font-size: 30px;
+
+}
+
+.opening_page2 {
+  margin: 10px 10px;
+  font-size: 30px;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 20px;
+  margin: 0px;
+  font-family: "Playfair Display", serif;
+}
+
+.pagbati {
+  padding: 6px 20px 6px 20px;
+  margin: 0px;
+  font-size: 20px;
+}
+
+.desc {
+  margin-left: 20px; 
+}
+
+.descpage2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+table {
+  background-color: #611905;
+  margin: 0px 10px;
+  padding: 5px;
+  border: 1px solid #611905;
+  border-spacing: 0px;
+}
+  
+th {
+  text-transform: uppercase;
+  text-align: left;
+  font-size: 0.75em;
+  letter-spacing: 0.2em;
+  padding: 5px 10px;
+  background-color: #fcba63;
+  color: #fff;
+}
+  
+td {
+  padding: 5px 10px;
+  color: #fff;
+}
+
+a {
+  color: #850825;
+  letter-spacing: 1px;
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+
+}
+
+nav {
+  padding: 0.5em;
+  background-color: #fcba63;
+}
+
+nav a {
+  text-transform: uppercase;
+  padding: .5em;
+  text-align: center;
+}
+nav a:hover {
+  color: #fff;
+}
+ 
+.button {
+  background-color: #fbccbf;
+  color: #850825;
+  border-color: #fbccbf;
+  border-radius: 300px;
+  -webkit-transition: .3s background-color linear;
+  -moz-transition: .3s background-color linear;
+  -o-transition: .3s background-color linear;
+  transition: .3s background-color linear;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #fcba63;
+  border-radius: 300px;
+  -webkit-transition: .1s background-color linear;
+  -moz-transition: .1s background-color linear;
+  -o-transition: .1s background-color linear;
+  transition: .1s background-color linear;
+  color: #850825;
+}
+  
+.offer {
+  text-transform: uppercase;  
+}
+
+footer {
+  background-color: #fcba63;
+  padding: 10px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}
